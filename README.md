@@ -8,7 +8,7 @@ I build and evaluate deep learning models, mainly for **computer vision**: segme
 
 - 🥇 **BAGFD-Net**: Multimodal Boundary-Aware Fusion for Crack Segmentation and Geometric Quantification. **Best Paper Award (Track 3), ICISET 2026** (co-author)
 - 📄 **Jute leaf disease classification**: benchmarking ViT, Swin-Tiny, EfficientNet-B0 and a lightweight attention-augmented ViT hybrid. Accepted at **IEEE ICCIT 2026** · [code](https://github.com/tasibsss/jute-leaf-vit-hybrid-benchmark)
-- 📄 **Potato leaf disease classification under distribution shift**: classical, CNN and transfer-learning approaches. Accepted at **ICMLANT 2026**
+- 📄 **Potato leaf disease classification under distribution shift**: classical, CNN and transfer-learning approaches. Accepted at **ICMLANT 2026** · [code](https://github.com/tasibsss/potato-leaf-distribution-shift)
 - 🎓 **Bachelor's thesis**: Quantum-inspired lightweight dense neural network for interpretable corn leaf disease identification
 
 ## 🚀 Featured projects
@@ -17,6 +17,7 @@ I build and evaluate deep learning models, mainly for **computer vision**: segme
 |---|---|---|
 | [UAV traffic congestion detection](https://github.com/tasibsss/uav-traffic-congestion-detection) | Drone-video pipeline: YOLOv8 vs RT-DETR detection, ByteTrack tracking, traffic parameters and congestion-level mapping | PyTorch, Ultralytics |
 | [Jute leaf ViT hybrid benchmark](https://github.com/tasibsss/jute-leaf-vit-hybrid-benchmark) | 4 models x 5 seeds, Wilson CIs, McNemar tests, Grad-CAM localization | PyTorch, HF Transformers |
+| [Potato leaf distribution shift](https://github.com/tasibsss/potato-leaf-distribution-shift) | MLP vs CNN vs MobileNetV2, tested from PlantVillage to real-world images | TensorFlow |
 | [Maize leaf disease classification](https://github.com/tasibsss/maize-leaf-disease-classification) | Disease and nutrient-deficiency classification on an imbalanced field dataset | TensorFlow |
 | [Unsupervised dimensionality reduction](https://github.com/tasibsss/unsupervised-neural-dim-reduction) | Non-deterministic unsupervised neural network for representation learning | Python |
 | [ML classification pipeline](https://github.com/tasibsss/ML) | Preprocessing and comparison of Naive Bayes, Decision Tree and KNN | Scikit-learn |
